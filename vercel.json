@@ -1,4 +1,7 @@
 {
+  "framework": null,
+  "buildCommand": "node -e \"require('fs').mkdirSync('redirect-output',{recursive:true});require('fs').writeFileSync('redirect-output/index.html','')\"",
+  "outputDirectory": "redirect-output",
   "redirects": [
     {
       "source": "/",
